@@ -28,7 +28,10 @@
           <p>Первые наблюдения за звёздами, Луной и планетами. Начните с того, что видно без телескопа.</p>
           <a class="button" href="#sky">Выбрать цель</a>
         </div>
-        <div class="planet-scene" aria-hidden="true"><div class="planet"></div></div>
+        <figure class="hero-photo">
+          <img src="images/saturn.jpg" alt="Сатурн и его кольца на снимке Cassini" fetchpriority="high">
+          <figcaption>Сатурн, Cassini</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -37,17 +40,17 @@
         <h2>Что посмотреть</h2>
         <div class="cards">
           <article>
-            <div class="picture moon" aria-hidden="true"></div>
+            <img class="picture planet-photo" src="images/moon.jpg" alt="Луна со следами кратеров на снимке Apollo 11" loading="lazy">
             <h3>Луна</h3>
             <p>Посмотрите на границу света и тени. В бинокль там хорошо заметны кратеры.</p>
           </article>
           <article>
-            <div class="picture star" aria-hidden="true"></div>
+            <img class="picture" src="images/big-dipper.jpg" alt="Большой Ковш в созвездии Большой Медведицы" loading="lazy">
             <h3>Созвездия</h3>
             <p>Начните с ковша Большой Медведицы и с его помощью найдите Полярную звезду.</p>
           </article>
           <article>
-            <div class="picture orbit" aria-hidden="true"></div>
+            <img class="picture planet-photo" src="images/jupiter.jpg" alt="Облачные полосы и Большое Красное Пятно Юпитера" loading="lazy">
             <h3>Планеты</h3>
             <p>Проверьте карту неба на текущую дату. Яркие Венеру и Юпитер можно увидеть без прибора, когда они над горизонтом.</p>
           </article>
@@ -62,7 +65,7 @@
           <p>Выберите безопасное открытое место, где фонари не светят в глаза. Для первого раза подойдёт знакомый парк с разрешённым вечерним доступом.</p>
           <p>Проверьте облачность и дайте глазам около 20–30 минут привыкнуть к темноте. Яркость телефона лучше уменьшить заранее.</p>
         </div>
-        <div class="landscape" aria-hidden="true"></div>
+        <img class="landscape" src="images/night.jpg" alt="Млечный Путь над заснеженными вершинами Скалистых гор" loading="lazy">
       </div>
     </section>
 
@@ -102,6 +105,20 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap">Тихий космос</div></footer>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#start">Тихий космос</a>
+      <details class="credits">
+        <summary>Источники фотографий</summary>
+        <ul>
+          <li>Сатурн. <a href="https://science.nasa.gov/photojournal/jewel-of-the-solar-system/">NASA / JPL-Caltech / SSI / Cornell</a></li>
+          <li>Луна. <a href="https://science.nasa.gov/3d-resources/apollo-11-view-of-the-moon/">NASA Johnson Space Center</a></li>
+          <li>Большой Ковш. <a href="https://www.astro4edu.org/resources/media/Qf45Sg7sn35/">Arya Anthony / IAU OAE</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Юпитер. <a href="https://science.nasa.gov/photojournal/cassini-jupiter-portrait/">NASA / JPL / Space Science Institute</a></li>
+          <li>Ночное небо. <a href="https://npgallery.nps.gov/AssetDetail/8626ef17-8163-4b4e-a742-d7439506f6d6">P. Gaines / NPS</a></li>
+        </ul>
+      </details>
+    </div>
+  </footer>
 </body>
 </html>

@@ -79,35 +79,26 @@ p { max-width: 39em; color: var(--muted); }
 .button.outline { background: transparent; color: var(--gold); }
 .button.outline:hover { color: #1c1822; background: var(--gold); }
 
-.planet-scene {
-  position: relative;
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  background:
-    radial-gradient(circle at 19% 23%, #f8d3a9 0 2px, transparent 3px),
-    radial-gradient(circle at 70% 8%, white 0 1px, transparent 2px),
-    radial-gradient(circle at 84% 73%, #ecc7c8 0 2px, transparent 3px),
-    radial-gradient(circle at 35% 88%, white 0 1px, transparent 2px);
+.hero-photo {
+  margin: 0;
+  min-width: 0;
 }
 
-.planet {
-  position: relative;
-  width: 65%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at 35% 26%, #ffdda0, #d28065 43%, #713d58 70%, #251f39 100%);
-  box-shadow: 0 0 75px #d57f5b5e;
+.hero-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border: 1px solid #ffffff27;
+  border-radius: 14px;
+  background: #07070b;
 }
 
-.planet::after {
-  content: "";
-  position: absolute;
-  inset: 36% -26%;
-  border: clamp(6px, 1.5vw, 18px) solid #d59b7e;
-  border-top-color: transparent;
-  border-radius: 50%;
-  transform: rotate(-20deg);
+.hero-photo figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: right;
 }
 
 .sky { background: #212139; }
@@ -119,26 +110,25 @@ p { max-width: 39em; color: var(--muted); }
 }
 
 .cards article { padding: 24px; border: 1px solid #ffffff28; border-radius: 12px; background: #181a30; }
-.picture { height: 145px; margin-bottom: 24px; border-radius: 7px; background-color: #222841; }
-.moon { background-image: radial-gradient(circle at 50% 50%, #ead3ae 0 32px, transparent 33px); }
-.star {
-  background-image:
-    radial-gradient(circle at 36% 45%, #e9ccb0 0 3px, transparent 4px),
-    radial-gradient(circle at 48% 64%, #fff4cd 0 3px, transparent 4px),
-    radial-gradient(circle at 63% 28%, #eee4ff 0 4px, transparent 5px),
-    radial-gradient(circle at 70% 51%, #fff4cd 0 2px, transparent 3px);
+.picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  margin-bottom: 24px;
+  border-radius: 7px;
+  background: #08090d;
 }
-.orbit { background-image: radial-gradient(ellipse at 50% 50%, #dd9e75 0 24px, transparent 25px 42px, #ac7895 43px 45px, transparent 46px); }
+.planet-photo { padding: 8px; }
 
 .place { background: #161a2d; }
 .landscape {
-  min-height: 300px;
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: center 78%;
   border-radius: 14px;
-  background:
-    radial-gradient(circle at 74% 25%, #f5d399 0 19px, transparent 20px),
-    linear-gradient(147deg, transparent 65%, #30304a 65%),
-    linear-gradient(30deg, #242b42 35%, transparent 35%),
-    linear-gradient(#212742, #72506b);
 }
 
 .bag { background: #30243c; }
@@ -153,10 +143,12 @@ p { max-width: 39em; color: var(--muted); }
 details { border-bottom: 1px solid #ffffff33; padding: 16px 0; }
 summary { cursor: pointer; font-weight: 600; }
 footer { padding: 22px 0; border-top: 1px solid #ffffff27; }
+.credits { border-bottom: 0; padding-bottom: 0; color: var(--muted); font-size: 14px; }
+.credits ul { padding-left: 20px; }
 
 @media (max-width: 720px) {
   .hero-inner, .split, .cards { grid-template-columns: 1fr; }
-  .planet-scene { width: min(330px, 90%); margin: auto; }
+  .hero-photo { width: min(500px, 100%); }
   .hero p { font-size: 17px; }
   .screen { padding-block: 54px; }
 }
