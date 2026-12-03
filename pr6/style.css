@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  border-top: 5px solid #2e393d;
+  background: #eef0ea;
+  color: #233039;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+.wrap { width: min(940px, 94%); margin: auto; }
+a { color: inherit; }
+.top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: center;
+  padding: 22px 0;
+}
+
+.brand { font: bold 26px Georgia, serif; }
+.brand, nav a { text-decoration: none; }
+.contact { padding: 6px 14px; border: 1px solid #2b7061; color: #225f52; }
+.top nav, .tabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-column: 1 / -1;
+  text-align: center;
+  background: #dce5df;
+}
+
+nav a { padding: 12px 4px; }
+nav a:hover, nav a[aria-current] { background: #286959; color: #fff; }
+.banner {
+  display: grid;
+  align-content: center;
+  padding: 26px;
+  min-height: 250px;
+  background: linear-gradient(132deg, #c0dcce 0 58%, #a5c5b5 58% 76%, #91b5a3 76%);
+}
+
+h1 { margin: 0; max-width: 550px; font: bold clamp(36px, 6vw, 66px)/1.07 Georgia, serif; }
+.tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tabs span { padding: 1px 5px; background: #286959; color: #fff; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
+  padding: 28px 0;
+}
+
+.tile { grid-column: span 2; }
+.half { grid-column: span 3; }
+.clients { grid-column: 1 / -1; }
+.tile h2 {
+  border-left: 6px solid #4f8e79;
+  border-bottom: 1px solid #b2c5bd;
+  padding-left: 9px;
+}
+h2 { font-size: 19px; margin: 0 0 12px; }
+p { margin: 4px 0 12px; }
+.intro { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.graphic { min-height: 95px; background: linear-gradient(135deg, #b1cec1 50%, #759d8c 50%); }
+.graphic.second { background: linear-gradient(45deg, #d0c8b3 52%, #8aa695 52%); }
+.clients div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.clients span { background: #dce5df; padding: 12px; text-align: center; }
+footer { background: #283a39; color: white; padding: 20px 0; }
+.foot { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+
+@media (max-width: 720px) {
+  .top nav { grid-template-columns: repeat(3, 1fr); }
+  .tile { grid-column: 1 / -1; }
+  .clients div, .tabs { grid-template-columns: repeat(2, 1fr); }
+  .foot { grid-template-columns: 1fr; }
+}
