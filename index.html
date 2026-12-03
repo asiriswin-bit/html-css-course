@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Первые шаги в наблюдении за ночным небом">
+  <title>Тихий космос</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top" id="start">
+    <div class="wrap header-inner">
+      <a class="brand" href="#start">Тихий космос</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#sky">Что смотреть</a>
+        <a href="#place">Место</a>
+        <a href="#bag">Подготовка</a>
+        <a href="#questions">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="screen hero">
+      <div class="wrap hero-inner">
+        <div>
+          <h1>Небо<br>рядом</h1>
+          <p>Первые наблюдения за звёздами, Луной и планетами. Начните с того, что видно без телескопа.</p>
+          <a class="button" href="#sky">Выбрать цель</a>
+        </div>
+        <div class="planet-scene" aria-hidden="true"><div class="planet"></div></div>
+      </div>
+    </section>
+
+    <section class="screen sky" id="sky">
+      <div class="wrap">
+        <h2>Что посмотреть</h2>
+        <div class="cards">
+          <article>
+            <div class="picture moon" aria-hidden="true"></div>
+            <h3>Луна</h3>
+            <p>Посмотрите на границу света и тени. В бинокль там хорошо заметны кратеры.</p>
+          </article>
+          <article>
+            <div class="picture star" aria-hidden="true"></div>
+            <h3>Созвездия</h3>
+            <p>Начните с ковша Большой Медведицы и с его помощью найдите Полярную звезду.</p>
+          </article>
+          <article>
+            <div class="picture orbit" aria-hidden="true"></div>
+            <h3>Планеты</h3>
+            <p>Проверьте карту неба на текущую дату. Яркие Венеру и Юпитер можно увидеть без прибора, когда они над горизонтом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen place" id="place">
+      <div class="wrap split">
+        <div>
+          <h2>Где смотреть</h2>
+          <p>Выберите безопасное открытое место, где фонари не светят в глаза. Для первого раза подойдёт знакомый парк с разрешённым вечерним доступом.</p>
+          <p>Проверьте облачность и дайте глазам около 20–30 минут привыкнуть к темноте. Яркость телефона лучше уменьшить заранее.</p>
+        </div>
+        <div class="landscape" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="screen bag" id="bag">
+      <div class="wrap split">
+        <div>
+          <h2>Что взять с собой</h2>
+          <p>Отметьте то, что уже положили в рюкзак.</p>
+        </div>
+        <fieldset class="checklist">
+          <legend>Список на вечер</legend>
+          <label><input type="checkbox"> Тёплая одежда</label>
+          <label><input type="checkbox"> Вода или термос</label>
+          <label><input type="checkbox"> Фонарик с красным светом</label>
+          <label><input type="checkbox"> Карта звёздного неба</label>
+          <label><input type="checkbox"> Бинокль, если есть</label>
+        </fieldset>
+      </div>
+    </section>
+
+    <section class="screen questions" id="questions">
+      <div class="wrap narrow">
+        <h2>Частые вопросы</h2>
+        <details>
+          <summary>Нужен ли телескоп?</summary>
+          <p>Для Луны, ярких планет и созвездий хватит глаз. Бинокль поможет рассмотреть Луну подробнее.</p>
+        </details>
+        <details>
+          <summary>Мешает ли полная Луна?</summary>
+          <p>Её свет затрудняет поиск слабых звёзд. Если цель вечера сама Луна, наблюдать можно и в полнолуние.</p>
+        </details>
+        <details>
+          <summary>Что делать, если облачно?</summary>
+          <p>Перенесите наблюдение на ясную ночь и заранее проверьте, где будут выбранные объекты.</p>
+        </details>
+        <a class="button outline" href="#start">В начало</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">Тихий космос</div></footer>
+</body>
+</html>
