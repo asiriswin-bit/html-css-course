@@ -33,13 +33,27 @@ nav a { padding: 12px 4px; }
 nav a:hover, nav a[aria-current] { background: #286959; color: #fff; }
 .banner {
   display: grid;
-  align-content: center;
-  padding: 26px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  align-items: stretch;
   min-height: 250px;
-  background: linear-gradient(132deg, #c0dcce 0 58%, #a5c5b5 58% 76%, #91b5a3 76%);
+  background: #c0dcce;
 }
 
-h1 { margin: 0; max-width: 550px; font: bold clamp(36px, 6vw, 66px)/1.07 Georgia, serif; }
+.banner-copy {
+  display: grid;
+  align-content: center;
+  padding: 26px;
+}
+
+.banner-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+h1 { margin: 0; font: bold clamp(32px, 5vw, 58px)/1.07 Georgia, serif; }
 .tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .tabs span { padding: 1px 5px; background: #286959; color: #fff; }
 .columns {
@@ -59,9 +73,14 @@ h1 { margin: 0; max-width: 550px; font: bold clamp(36px, 6vw, 66px)/1.07 Georgia
 }
 h2 { font-size: 19px; margin: 0 0 12px; }
 p { margin: 4px 0 12px; }
-.intro { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
-.graphic { min-height: 95px; background: linear-gradient(135deg, #b1cec1 50%, #759d8c 50%); }
-.graphic.second { background: linear-gradient(45deg, #d0c8b3 52%, #8aa695 52%); }
+.intro { display: grid; grid-template-columns: minmax(0, 110px) minmax(0, 1fr); gap: 12px; }
+.intro-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid #b2c5bd;
+}
 .clients div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
 .clients span { background: #dce5df; padding: 12px; text-align: center; }
 footer { background: #283a39; color: white; padding: 20px 0; }
@@ -69,7 +88,9 @@ footer { background: #283a39; color: white; padding: 20px 0; }
 
 @media (max-width: 720px) {
   .top nav { grid-template-columns: repeat(3, 1fr); }
+  .banner { grid-template-columns: 1fr; }
+  .banner-photo { height: auto; max-height: 280px; }
   .tile { grid-column: 1 / -1; }
-  .clients div, .tabs { grid-template-columns: repeat(2, 1fr); }
+  .clients div, .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot { grid-template-columns: 1fr; }
 }

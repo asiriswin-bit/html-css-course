@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ровная линия</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=photos">
 </head>
 <body>
   <header class="wrap top" id="home">
@@ -22,8 +22,11 @@
 
   <main class="wrap">
     <section class="banner">
-      <h1>Проектируем понятные сайты</h1>
-      <p>Дизайн и вёрстка для небольших команд</p>
+      <div class="banner-copy">
+        <h1>Проектируем понятные сайты</h1>
+        <p>Дизайн и вёрстка для небольших команд</p>
+      </div>
+      <img class="banner-photo" src="images/workspace.jpg" alt="Рабочий стол с ноутбуком и монитором" fetchpriority="high">
     </section>
     <nav class="tabs" aria-label="Быстрые ссылки">
       <a href="#about"><span>1</span> Студия</a>
@@ -36,14 +39,14 @@
       <section class="tile half" id="about">
         <h2>О студии</h2>
         <div class="intro">
-          <div class="graphic" aria-hidden="true"></div>
+          <img class="intro-photo" src="images/studio.jpg" alt="Ноутбук с кодом на рабочем столе" loading="lazy">
           <p>Работаем с небольшими компаниями и местными инициативами. Собираем страницы, которые удобно читать и на компьютере, и на телефоне.</p>
         </div>
       </section>
       <section class="tile half">
         <h2>Подход</h2>
         <div class="intro">
-          <div class="graphic second" aria-hidden="true"></div>
+          <img class="intro-photo" src="images/planning.jpg" alt="Документы и ноутбук на рабочей встрече" loading="lazy">
           <p>Сначала выясняем, зачем человеку нужна страница. Затем собираем структуру, согласовываем макет и проверяем готовый сайт.</p>
         </div>
       </section>
